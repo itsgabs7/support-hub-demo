@@ -1,8 +1,10 @@
 # Support Hub Demo
 
+**[Experimentar a demo](https://support-hub-demo.vercel.app)** · Abre no navegador como visitante, sem login.
+
 Projeto interativo de portfólio que mostra como uma equipe de suporte pode organizar solicitações, acompanhar devoluções e transformar informações de produtos em fichas técnicas compartilháveis. Todos os registros de exemplo são fictícios.
 
-[Abrir a demonstração](https://support-hub-demo.vercel.app) · [English README](README.md) · [Arquitetura](docs/architecture.md) · [Validação](docs/validation.md)
+[English README](README.md) · [Arquitetura](docs/architecture.md) · [Validação](docs/validation.md)
 
 ## Impacto demonstrado
 

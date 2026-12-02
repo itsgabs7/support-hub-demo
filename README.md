@@ -1,8 +1,10 @@
 # Support Hub Demo
 
+**[Try the live demo](https://support-hub-demo.vercel.app)** · Opens in your browser as a guest, with no sign-in required.
+
 An interactive portfolio project that shows how a support team can organize requests, track returns, and turn product information into shareable technical sheets. The interface is in Brazilian Portuguese and all example records are fictional.
 
-[Open the live demo](https://support-hub-demo.vercel.app) · [Leia em português](README.pt-BR.md) · [Architecture](docs/architecture.md) · [Validation](docs/validation.md)
+[Leia em português](README.pt-BR.md) · [Architecture](docs/architecture.md) · [Validation](docs/validation.md)
 
 ![Returns dashboard in the dark theme, with fictional metrics and recent cases](docs/screenshots/desktop.png)
 
