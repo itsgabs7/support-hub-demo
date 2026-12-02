@@ -1,32 +1,35 @@
 # Support Hub Demo
 
-Demonstração interativa de um painel de operações de suporte para portfólio. Explore chamados, fichas técnicas, devoluções, agenda e atividades de uma equipe fictícia.
+Projeto interativo de portfólio que mostra como uma equipe de suporte pode organizar solicitações, acompanhar devoluções e transformar informações de produtos em fichas técnicas compartilháveis. Todos os registros de exemplo são fictícios.
 
-[English README](README.md) · [Arquitetura e implantação](docs/architecture.md) · [Segurança e checklist](docs/security.md)
+[English README](README.md) · [Arquitetura](docs/architecture.md) · [Validação](docs/validation.md)
 
-## O que experimentar
+## Impacto demonstrado
 
-- Crie e edite registros nas telas de fichas técnicas, pendências, suporte, devoluções e calendário.
-- Consulte métricas de devoluções e atividades de uma equipe fictícia.
-- Baixe uma ficha técnica para impressão, consulte rascunhos de mensagens e experimente o assistente simulado.
+- **Triagem mais clara.** O painel de devoluções reúne situação, tendências e registros recentes. É possível filtrar, atualizar casos e acompanhar o reflexo no painel.
+- **Documentação consistente.** A prévia permite revisar os dados do produto antes de baixar a ficha técnica para impressão.
+- **Experimentação segura.** O visitante pode cadastrar, editar e excluir exemplos. As alterações sobrevivem ao recarregamento e cada aba aberta de forma independente começa com seus próprios dados.
+- **Operação simples.** O build tem quatro arquivos estáticos e zero dependências de execução. Funciona sem servidor de aplicação, banco de dados ou credenciais.
+
+As métricas do painel são fictícias. O projeto demonstra fluxos e decisões técnicas. Resultados de operação em produção não foram medidos.
+
+## Experimente
+
+1. Abra **Devoluções**, crie um caso fictício e veja o painel refletir a mudança de situação.
+2. Em **Gerador de fichas**, preencha um produto fictício e baixe a ficha.
+3. Teste o assistente simulado e use **Restaurar dados da demo** para voltar aos exemplos iniciais.
+
+[Dashboard](docs/screenshots/desktop.png) · [Ficha técnica](docs/screenshots/technical-sheet.png) · [Visão móvel](docs/screenshots/mobile.png)
 
 ## Executar localmente
 
-Use Node.js 22 ou superior. O projeto funciona sem instalar dependências.
+Com Node.js 22 ou superior:
 
 ```sh
 npm test
 npm run dev
 ```
 
-Abra <http://127.0.0.1:4173> para entrar como visitante e escolha um módulo no menu. Use **Restaurar dados da demo** para voltar ao cenário inicial. As alterações ficam na aba atual, inclusive após recarregar a página. Uma aba aberta independentemente começa com os dados iniciais.
+Abra <http://127.0.0.1:4173>. Execute `npm run build` para gerar a saída em `dist/`.
 
-## Gerar o build
-
-```sh
-npm run build
-```
-
-O build reúne em `dist/` os arquivos do manifesto revisado. A demo gera documentos localmente e simula as respostas de IA. Use dados fictícios ao experimentar os formulários.
-
-A configuração para hospedagem estática na Vercel está incluída. A publicação depende de aprovação e confirmação dos direitos sobre o código e os materiais derivados.
+[Segurança e isolamento](docs/security.md) · [Configuração da Vercel](vercel.json)

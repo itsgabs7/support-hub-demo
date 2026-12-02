@@ -45,6 +45,7 @@ const shade = document.querySelector(".shade");
 const menuButton = document.querySelector(".menu-toggle");
 const dock = document.querySelector(".mobile-nav");
 const notice = document.querySelector("#notice");
+const compactForm = window.matchMedia("(max-width: 850px), (pointer: coarse)");
 const today = () => localDay(0);
 const initialReturns = { tab: "dashboard", details: false, filters: false, days: 30, status: "", query: "" };
 const returnView = { ...initialReturns };
@@ -295,7 +296,7 @@ function showEditor(kind, record) {
       <button class="button primary" type="submit">Salvar</button></menu>
   </form>`;
   if (!editor.open) editor.showModal();
-  editor.querySelector('[name="title"]').focus();
+  editor.querySelector(compactForm.matches ? '[data-action="close"]' : '[name="title"]').focus();
 }
 
 function showConfirm(operation) {
@@ -315,7 +316,7 @@ function showAssistant(initial = "", title = "Assistente demonstrativo") {
     <menu><button class="button primary" type="submit">Gerar sugestão</button></menu></form>
   <p class="output" role="status" hidden></p>`;
   if (!assistant.open) assistant.showModal();
-  assistant.querySelector("textarea").focus();
+  assistant.querySelector(compactForm.matches ? '[data-action="close"]' : "textarea").focus();
 }
 
 function download({ filename, mime, text }) {
@@ -503,5 +504,16 @@ window.addEventListener("hashchange", route);
 window.matchMedia("(min-width: 851px)").addEventListener("change", event => {
   if (event.matches) setMenu(false);
 });
+const viewport = window.visualViewport;
+if (viewport) {
+  const syncDialogViewport = () => {
+    const { style } = document.documentElement;
+    style.setProperty("--dialog-viewport-height", `${viewport.height}px`);
+    style.setProperty("--dialog-viewport-top", `${viewport.offsetTop}px`);
+  };
+  viewport.addEventListener("resize", syncDialogViewport);
+  viewport.addEventListener("scroll", syncDialogViewport);
+  syncDialogViewport();
+}
 route();
 if (!store.storageAvailable()) announce("O armazenamento da aba está indisponível. Os dados serão mantidos até recarregar a página.");
