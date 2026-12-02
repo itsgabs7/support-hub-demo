@@ -22,7 +22,7 @@ Foram observados o menu vinho, os grupos de navegação, o cabeçalho, a hierarq
 | Requisições e erros | O registro de rede do Chromium indicou somente o documento e três recursos servidos na própria origem. O ícone incorporado e os downloads locais dispensam requisições de rede. Não foram registrados erros de JavaScript nem de política de conteúdo durante a navegação e os downloads. |
 | Prévia HTTP | A raiz forneceu os cabeçalhos esperados. Pedidos por documentação, configuração Git, arquivo de ambiente e banco retornaram 404. POST retornou 405. |
 | Build e screenshots | Quatro arquivos no artefato estático. Os screenshots foram revisados visualmente e os PNGs têm apenas os blocos estruturais de imagem. |
-| Vercel hospedada | Pendente de autorização. A prévia local exercita a configuração de cabeçalhos e o mesmo diretório de saída. |
+| Vercel hospedada | A URL de produção respondeu sem login. Os quatro arquivos publicados correspondem ao build auditado. Os cabeçalhos de segurança e a abertura do assistente em tela móvel emulada foram verificados. |
 | Navegadores e dispositivos adicionais | A validação usou Chromium e resolução móvel emulada. Safari, Firefox e aparelhos físicos ficaram fora da rodada. |
 
 [Dashboard desktop](screenshots/desktop.png) · [Ficha técnica desktop](screenshots/technical-sheet.png) · [Ficha técnica mobile](screenshots/mobile.png)

@@ -8,12 +8,12 @@ A política de conteúdo limita scripts, estilos e recursos à origem da demo, p
 
 ## Checklist antes da publicação
 
-- [ ] Confirmar autorização da empresa para publicar código, design derivado, screenshots e identidade demonstrativa.
-- [ ] Aprovar esta versão e o conteúdo de todo o repositório público, incluindo o histórico e a documentação.
+- [x] Confirmar direitos sobre o código, o design e as capturas da demo. O autor confirmou a titularidade e aprovou a versão com identidade própria.
+- [x] Aprovar o conteúdo do repositório público, incluindo o histórico e a documentação.
 - [ ] Confirmar política de licenciamento antes de adicionar uma licença.
-- [ ] Repetir auditoria de segredos no diretório, histórico Git e build final se houver mudanças.
-- [ ] Confirmar elegibilidade do plano escolhido e revisar os cabeçalhos e requisições após a implantação de prévia.
-- [ ] Aprovar separadamente a publicação do repositório e o deploy público.
+- [x] Auditar o diretório, o histórico Git e o build publicado. Repetir a auditoria após mudanças.
+- [x] Confirmar a hospedagem no plano Hobby e revisar a resposta pública e os cabeçalhos após a implantação.
+- [x] Obter aprovação para publicar o repositório e o site.
 
 ## Verificações locais
 

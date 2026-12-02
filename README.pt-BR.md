@@ -2,7 +2,7 @@
 
 Projeto interativo de portfólio que mostra como uma equipe de suporte pode organizar solicitações, acompanhar devoluções e transformar informações de produtos em fichas técnicas compartilháveis. Todos os registros de exemplo são fictícios.
 
-[English README](README.md) · [Arquitetura](docs/architecture.md) · [Validação](docs/validation.md)
+[Abrir a demonstração](https://support-hub-demo.vercel.app) · [English README](README.md) · [Arquitetura](docs/architecture.md) · [Validação](docs/validation.md)
 
 ## Impacto demonstrado
 
