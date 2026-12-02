@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Support Hub Demo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2396333e'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/support-hub.css">
+  <script type="module" src="/src/ui.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Pular para o conteúdo</a>
+  <div class="layout">
+    <header class="topbar">
+      <button class="icon-button menu-toggle" type="button" data-action="menu" aria-label="Abrir navegação" aria-controls="sidebar" aria-expanded="false"></button>
+      <div class="breadcrumbs"><span>Support Hub</span><span aria-hidden="true">/</span><strong id="breadcrumb">Devoluções</strong></div>
+      <div class="toolbar">
+        <span class="demo-tag">Ambiente demonstrativo</span>
+        <button class="icon-button" type="button" data-action="theme" aria-label="Alternar tema" aria-pressed="false"></button>
+      </div>
+    </header>
+    <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
+      <a class="brand" href="#returns">
+        <span class="brand-symbol" aria-hidden="true"></span>
+        <span><strong>Support Hub</strong><small>Espaço de trabalho</small></span>
+      </a>
+      <nav class="navigation" aria-label="Seções">
+        <div class="nav-group">
+          <p>Documentos</p>
+          <a href="#generator" data-page="generator">Gerador de fichas</a>
+          <a href="#requests" data-page="requests" class="nav-child">Pendências</a>
+          <a href="#history" data-page="history" class="nav-child">Fichas salvas</a>
+        </div>
+        <div class="nav-group">
+          <p>Atendimento</p>
+          <a href="#messages" data-page="messages">Mensagens rápidas</a>
+          <a href="#support" data-page="support">Pendências do suporte</a>
+          <a href="#returns" data-page="returns">Devoluções</a>
+          <a href="#calendar" data-page="calendar">Calendário</a>
+        </div>
+        <div class="nav-group">
+          <p>Equipe</p>
+          <a href="#activity" data-page="activity">Acompanhamento da equipe</a>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="reset-button" type="button" data-action="reset">Restaurar dados da demo</button>
+        <div class="visitor"><span aria-hidden="true">V</span><div><strong>Visitante</strong><small>Dados fictícios</small></div></div>
+      </div>
+    </aside>
+    <div class="shade" data-action="menu-close" hidden></div>
+    <main id="content" tabindex="-1"></main>
+    <nav class="mobile-nav" aria-label="Atalhos da navegação">
+      <a href="#generator" data-page="generator">Fichas</a>
+      <a href="#support" data-page="support">Suporte</a>
+      <a href="#messages" data-page="messages">Mensagens</a>
+      <a href="#calendar" data-page="calendar">Agenda</a>
+      <a href="#returns" data-page="returns">Devoluções</a>
+      <button type="button" data-action="menu" aria-controls="sidebar" aria-expanded="false">Menu</button>
+    </nav>
+  </div>
+  <button class="assistant-trigger" type="button" data-action="assistant" aria-label="Abrir assistente simulado"></button>
+  <dialog id="editor" aria-labelledby="editor-title"></dialog>
+  <dialog id="assistant" aria-labelledby="assistant-title"></dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <noscript>Ative o JavaScript para experimentar a demonstração.</noscript>
+</body>
+</html>

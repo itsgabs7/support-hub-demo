@@ -1,0 +1,13 @@
+{
+  "name": "support-hub-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An isolated, browser-only support operations portfolio demo.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/preview.mjs",
+    "test": "node --test"
+  }
+}

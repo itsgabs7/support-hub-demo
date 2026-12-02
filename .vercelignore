@@ -1,0 +1,14 @@
+.git/
+docs/
+test/
+tests/
+dist/
+node_modules/
+.env*
+*.log
+*.db
+*.sqlite*
+*.bak
+coverage/
+playwright-report/
+test-results/
