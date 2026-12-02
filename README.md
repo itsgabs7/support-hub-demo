@@ -1,39 +1,39 @@
 # Support Hub Demo
 
-**[Try the live demo](https://support-hub-demo.vercel.app)** · Opens in your browser as a guest, with no sign-in required.
+**[Experimentar a demo](https://support-hub-demo.vercel.app)** · Abre no navegador como visitante, sem login.
 
-An interactive portfolio project that shows how a support team can organize requests, track returns, and turn product information into shareable technical sheets. The interface is in Brazilian Portuguese and all example records are fictional.
+Projeto interativo de portfólio que mostra como uma equipe de suporte pode organizar solicitações, acompanhar devoluções e transformar informações de produtos em fichas técnicas compartilháveis. Todos os registros de exemplo são fictícios.
 
-[Leia em português](README.pt-BR.md) · [Architecture](docs/architecture.md) · [Validation](docs/validation.md)
+[Read in English](README.en.md) · [Arquitetura](docs/architecture.md) · [Validação](docs/validation.md)
 
-![Returns dashboard in the dark theme, with fictional metrics and recent cases](docs/screenshots/desktop.png)
+![Painel de devoluções no tema escuro com métricas e casos fictícios](docs/screenshots/desktop.png)
 
-## What this project demonstrates
+## Impacto demonstrado
 
-- **Clearer triage.** A returns dashboard brings status counts, trends and recent records into one view. Visitors can filter and update cases, then see the dashboard reflect their changes.
-- **Consistent documentation.** A live preview helps visitors review product details before downloading a printable technical sheet.
-- **Safe hands-on evaluation.** Visitors can create, edit, and delete sample records. Changes persist on reload in the same tab, and each independently opened tab starts with its own data.
-- **Low-maintenance delivery.** The demo builds to four static files and has zero runtime dependencies. It runs without a backend, database, or service credentials.
+- **Triagem mais clara.** O painel de devoluções reúne situação, tendências e registros recentes. É possível filtrar, atualizar casos e acompanhar o reflexo no painel.
+- **Documentação consistente.** A prévia permite revisar os dados do produto antes de baixar a ficha técnica para impressão.
+- **Experimentação segura.** O visitante pode cadastrar, editar e excluir exemplos. As alterações sobrevivem ao recarregamento e cada aba aberta de forma independente começa com seus próprios dados.
+- **Operação simples.** O build tem quatro arquivos estáticos e zero dependências de execução. Funciona sem servidor de aplicação, banco de dados ou credenciais.
 
-The dashboard uses fictional figures. The project demonstrates workflows and technical decisions. It makes no claim about production outcomes.
+As métricas do painel são fictícias. O projeto demonstra fluxos e decisões técnicas. Resultados de operação em produção não foram medidos.
 
-## Try the workflow
+## Experimente
 
-1. Open **Devoluções** and create a fictional case. Change its status and check the dashboard.
-2. Open **Gerador de fichas**, enter a fictional product, and download its technical sheet.
-3. Try the simulated assistant, then select **Restaurar dados da demo** to reset your tab.
+1. Abra **Devoluções**, crie um caso fictício e veja o painel refletir a mudança de situação.
+2. Em **Gerador de fichas**, preencha um produto fictício e baixe a ficha.
+3. Teste o assistente simulado e use **Restaurar dados da demo** para voltar aos exemplos iniciais.
 
-[Technical sheet on desktop](docs/screenshots/technical-sheet.png) · [Mobile view](docs/screenshots/mobile.png)
+[Dashboard](docs/screenshots/desktop.png) · [Ficha técnica](docs/screenshots/technical-sheet.png) · [Visão móvel](docs/screenshots/mobile.png)
 
-## Run locally
+## Executar localmente
 
-With Node.js 22 or later:
+Com Node.js 22 ou superior:
 
 ```sh
 npm test
 npm run dev
 ```
 
-Open <http://127.0.0.1:4173>. Run `npm run build` to generate the deployable output in `dist/`.
+Abra <http://127.0.0.1:4173>. Execute `npm run build` para gerar a saída em `dist/`.
 
-[Security and data isolation](docs/security.md) · [Vercel configuration](vercel.json)
+[Segurança e isolamento](docs/security.md) · [Configuração da Vercel](vercel.json)
